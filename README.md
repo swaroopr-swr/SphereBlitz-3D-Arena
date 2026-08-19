@@ -2,6 +2,8 @@
 
 SphereBlitz 3D Arena is an action-packed 3D arena game developed with Unity. Navigate your sphere through challenging arenas, featuring neon aesthetics and fast-paced gameplay.
 
+🎮 **[Play the Game on Unity Play](https://play.unity.com/en/games/81cd17ba-7ac0-4f92-85bb-e44a86d350ac/sphere-blitz-neon-arena)**
+
 ## Features
 - **3D Arena Gameplay:** Fast-paced action in a dynamic 3D environment.
 - **Neon Visuals:** Engaging neon graphics and energetic atmosphere.
